@@ -1,4 +1,3 @@
-Python
 import argparse
 import asyncio
 import json
