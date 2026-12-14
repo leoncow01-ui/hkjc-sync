@@ -28,8 +28,16 @@ async def fetch_racecard_html(page, race_no: int = 1, race_date: str = "", racec
     if params:
         url = f"{url}?{'&'.join(params)}"
 
-    await page.goto(url, wait_until="networkidle", timeout=45000)
-    await page.wait_for_timeout(1500)
+    for attempt in range(3):
+        try:
+            await page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            await page.wait_for_selector("table", timeout=15000)
+            await page.wait_for_timeout(1500)
+            return await page.content()
+        except Exception as e:
+            print(f"[重試 {attempt+1}/3] 第 {race_no} 場載入較慢: {e}")
+            await page.wait_for_timeout(2000)
+
     return await page.content()
 
 
@@ -40,7 +48,7 @@ def parse_meeting_info(soup: BeautifulSoup) -> dict:
     venue = "ST" if "沙田" in text else ("HV" if "跑馬地" in text else "ST")
     venue_zh = "沙田" if venue == "ST" else "跑馬地"
 
-    race_links = soup.select("table.f_fs12 a[href*='RaceNo='], div.raceNum a[href*='RaceNo=']")
+    race_links = soup.select("a[href*='RaceNo=']")
     race_nos = set()
     for a in race_links:
         m = re.search(r"RaceNo=(\d+)", a.get("href", ""))
@@ -147,12 +155,18 @@ def parse_single_race(soup: BeautifulSoup, race_no: int) -> dict:
 
 async def scrape_all() -> dict:
     async with async_playwright() as p:
-        browser = await p.chromium.launch(headless=True)
+        browser = await p.chromium.launch(
+            headless=True,
+            args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+        )
         context = await browser.new_context(
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
             locale="zh-HK",
         )
         page = await context.new_page()
+
+        # 阻擋圖片與字型載入，大幅加快抓取速度並避免逾時
+        await page.route("**/*.{png,jpg,jpeg,gif,webp,svg,woff,woff2,ttf}", lambda route: route.abort())
 
         html_r1 = await fetch_racecard_html(page, race_no=1)
         soup_r1 = BeautifulSoup(html_r1, "lxml")
