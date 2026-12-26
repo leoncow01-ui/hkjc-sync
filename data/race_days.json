@@ -1,90 +1,98 @@
 {
-  "updatedAt": "2026-12-26 18:36:09",
+  "updatedAt": "2026-12-26 18:58:40",
   "source": "HKJC Official RaceCard",
   "meeting": {
-    "dateText": "26/12/2026",
+    "dateText": "2026年12月26日",
     "venue": "ST",
     "venueZh": "沙田",
-    "totalRaces": 10
+    "totalRaces": 11
   },
   "races": [
     {
       "raceNo": 1,
-      "title": "第 1 場",
-      "distance": 1200,
-      "raceClass": "第四班",
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
       "trackType": "草地",
       "horses": []
     },
     {
       "raceNo": 2,
-      "title": "第 2 場",
-      "distance": 1200,
-      "raceClass": "第四班",
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
       "trackType": "草地",
       "horses": []
     },
     {
       "raceNo": 3,
-      "title": "第 3 場",
-      "distance": 1200,
-      "raceClass": "第四班",
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
       "trackType": "草地",
       "horses": []
     },
     {
       "raceNo": 4,
-      "title": "第 4 場",
-      "distance": 1200,
-      "raceClass": "第四班",
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
       "trackType": "草地",
       "horses": []
     },
     {
       "raceNo": 5,
-      "title": "第 5 場",
-      "distance": 1200,
-      "raceClass": "第四班",
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
       "trackType": "草地",
       "horses": []
     },
     {
       "raceNo": 6,
-      "title": "第 6 場",
-      "distance": 1200,
-      "raceClass": "第四班",
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
       "trackType": "草地",
       "horses": []
     },
     {
       "raceNo": 7,
-      "title": "第 7 場",
-      "distance": 1200,
-      "raceClass": "第四班",
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
       "trackType": "草地",
       "horses": []
     },
     {
       "raceNo": 8,
-      "title": "第 8 場",
-      "distance": 1200,
-      "raceClass": "第四班",
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
       "trackType": "草地",
       "horses": []
     },
     {
       "raceNo": 9,
-      "title": "第 9 場",
-      "distance": 1200,
-      "raceClass": "第四班",
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
       "trackType": "草地",
       "horses": []
     },
     {
       "raceNo": 10,
-      "title": "第 10 場",
-      "distance": 1200,
-      "raceClass": "第四班",
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
+      "trackType": "草地",
+      "horses": []
+    },
+    {
+      "raceNo": 11,
+      "title": "第 11 場 - 金盞花讓賽 2026年12月26日, 星期六, 沙田, 17:45 草地, \"A\" 賽道, 1400米, 好地 獎金: $1,860,000, 評分: 80-60, 第三班",
+      "distance": 1400,
+      "raceClass": "第三班",
       "trackType": "草地",
       "horses": []
     }
